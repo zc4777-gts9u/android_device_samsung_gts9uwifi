@@ -28,9 +28,12 @@ $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
 PRODUCT_DEVICE := gts9uwifi
 PRODUCT_NAME := lineage_gts9uwifi
-PRODUCT_BRAND := samsung
-PRODUCT_MODEL := SM-X910
-PRODUCT_MANUFACTURER := samsung
+PRODUCT_BRAND := Samsung
+PRODUCT_MODEL := Galaxy Tab S9 Ultra
+PRODUCT_MANUFACTURER := Samsung
+PRODUCT_BRAND_FOR_ATTESTATION := samsung
+PRODUCT_MODEL_FOR_ATTESTATION := SM-X910
+PRODUCT_MANUFACTURER_FOR_ATTESTATION := samsung
 
 ## S Pen
 TARGET_HAVE_SPEN := true

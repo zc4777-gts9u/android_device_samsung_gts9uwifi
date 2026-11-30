@@ -47,10 +47,6 @@ DEVICE_PACKAGE_OVERLAYS += \
 # Activity orientations are read from the Settings APK when it is parsed.
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += $(LOCAL_PATH)/overlay-face-orientation
 
-# Samsung commercial device name
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/floating_feature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/floating_feature.xml
-
 # Built-in display brightness and outdoor HBM
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/displayconfig/display_id_4630946478520245635.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946478520245635.xml
