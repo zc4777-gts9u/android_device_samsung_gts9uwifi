@@ -21,4 +21,5 @@
     <bool name="config_waitForScreenOnBeforePowerButtonReveal">true</bool>
     <!-- EFFECT_CLICK drives the DC motor once using the existing HAL calibration. -->
     <integer name="config_volumeDialogKeyHapticEffect">0</integer>
+    <bool name="config_volumeSliderDragHapticsEnabled">false</bool>
 </resources>
