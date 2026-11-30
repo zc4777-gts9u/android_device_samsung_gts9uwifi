@@ -1,0 +1,3 @@
+# Palm rejection is applied through the existing Goodix command node.
+allow init vendor_sysfs_touchscreen:dir search;
+allow init vendor_sysfs_touchscreen_writable:file { open write };

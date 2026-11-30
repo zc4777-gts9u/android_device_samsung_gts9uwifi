@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+
+# Apply after the touchscreen has probed, including when the setting changes.
+on property:sys.boot_completed=1 && property:persist.sys.gts9uwifi.always_palm_rejection=*
+    write /sys/class/sec/tsp/cmd set_always_palm_rejection,${persist.sys.gts9uwifi.always_palm_rejection}

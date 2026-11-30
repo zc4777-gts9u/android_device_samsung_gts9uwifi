@@ -31,6 +31,9 @@ $(call soong_config_set,samsung_sm8550_fstab,gts9uwifi,true)
 PRODUCT_PACKAGES += \
     init.gts9uwifi.rc
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/etc/init.gts9uwifi.palm_rejection.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.gts9uwifi.palm_rejection.rc
+
 # Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
