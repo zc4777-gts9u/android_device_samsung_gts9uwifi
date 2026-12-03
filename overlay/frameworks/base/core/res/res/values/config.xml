@@ -168,6 +168,14 @@
         <item>40</item>
     </integer-array>
 
+    <!-- Default notification pattern for the tablet's DC motor. -->
+    <integer-array name="config_defaultNotificationVibePattern">
+        <item>0</item>
+        <item>100</item>
+        <item>150</item>
+        <item>100</item>
+    </integer-array>
+
     <!-- Vibrator pattern for feedback about booting with safe mode enabled -->
     <integer-array name="config_safeModeEnabledVibePattern">
         <item>0</item>
