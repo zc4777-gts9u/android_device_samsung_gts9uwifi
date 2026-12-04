@@ -23,7 +23,7 @@ ro.crypto.metadata_init_delete_all_keys.enabled=true
 
 # udfpsProps
 ro.vendor.fingerprint.type=udfps_optical
-ro.vendor.fingerprint.sensor_location=924|2742|92
+ro.vendor.fingerprint.sensor_location=924|2762|92
 ro.vendor.fingerprint.request_touch_event=true
 
 # surfaceflinger
@@ -64,6 +64,5 @@ vendor.usb.product_string=Galaxy Tab S9 Ultra
 
 # Wait for the panel driver's brightness-ready notification before fingerprint capture.
 ro.vendor.fingerprint.mask_brightness_path=/sys/class/lcd/panel/actual_mask_brightness
-# Use the panel's green circle as additional illumination during enrollment.
+# Use the panel's green circle for enrollment and authentication.
 ro.vendor.fingerprint.mask_control_path=/sys/class/lcd/panel/fp_green_circle
-ro.vendor.fingerprint.mask_control_enroll_only=true

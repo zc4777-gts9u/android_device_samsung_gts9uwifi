@@ -8,7 +8,7 @@
     <!-- UDFPS sensor center/radius in pixels (x, y, r). Matches vendor sensor_location. -->
     <integer-array name="config_udfps_sensor_props" translatable="false">
         <item>924</item>
-        <item>2742</item>
+        <item>2762</item>
         <item>92</item>
     </integer-array>
 
