@@ -34,6 +34,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/init.gts9uwifi.palm_rejection.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.gts9uwifi.palm_rejection.rc
 
+# Honor the Goodix touchscreen's Samsung palm gesture events.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sec_touchscreen.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/sec_touchscreen.idc
+
 # Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

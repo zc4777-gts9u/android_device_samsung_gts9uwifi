@@ -1,3 +1,4 @@
-# Palm rejection is applied through the existing Goodix command node.
+# Give the fingerprint HAL its touchscreen sysfs endpoint.
 allow init vendor_sysfs_touchscreen:dir search;
 allow init vendor_sysfs_touchscreen_writable:file { open write };
+allow init vendor_sysfs_fingerprint_touch:file setattr;

@@ -1,2 +1,1 @@
 ro.surface_flinger.enable_sdr_dimming u:object_r:surfaceflinger_prop:s0 exact bool
-persist.sys.gts9uwifi.always_palm_rejection u:object_r:gts9uwifi_palm_rejection_prop:s0 exact enum 0 1

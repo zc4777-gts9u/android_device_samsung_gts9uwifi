@@ -66,3 +66,4 @@ vendor.usb.product_string=Galaxy Tab S9 Ultra
 ro.vendor.fingerprint.mask_brightness_path=/sys/class/lcd/panel/actual_mask_brightness
 # Use the panel's green circle for enrollment and authentication.
 ro.vendor.fingerprint.mask_control_path=/sys/class/lcd/panel/fp_green_circle
+ro.vendor.fingerprint.udfps_touch_path=/sys/class/sec/tsp/udfps_touch
