@@ -100,6 +100,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml
 
+# Enable the DSP tilt detector for lift-to-ambient-display.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sensors/sns_gts9uwifi_tilt.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_gts9uwifi_tilt.json
+
 # FOD
 PRODUCT_PACKAGES += sensors.samsung
 

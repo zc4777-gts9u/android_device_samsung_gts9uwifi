@@ -1,0 +1,10 @@
+{
+    "config": {
+        "hw_platform": ["MTP"],
+        "soc_id": ["519"]
+    },
+    "sns_tilt": {
+        "owner": "sns_tilt",
+        "enabled": {"ver": "1", "type": "int", "data": "1"}
+    }
+}
