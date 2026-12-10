@@ -199,7 +199,10 @@
          The default is false. -->
     <bool name="config_lidControlsSleep">true</bool>
 
-        <!-- Whether the always on display mode is available. -->
+    <!-- Keep the screen black until keyguard draws on a power-button wake during screen-off. -->
+    <bool name="config_waitForKeyguardOnInterruptedScreenOff">true</bool>
+
+    <!-- Whether the always on display mode is available. -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
 
     <!-- Control whether the always on display mode is enabled by default. This value will be used
